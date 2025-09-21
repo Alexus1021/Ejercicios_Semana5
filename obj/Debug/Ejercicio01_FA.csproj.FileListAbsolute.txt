@@ -1,0 +1,7 @@
+D:\Ejercicios_FA\Ejercicio01_FA\bin\Debug\Ejercicio01_FA.exe.config
+D:\Ejercicios_FA\Ejercicio01_FA\bin\Debug\Ejercicio01_FA.exe
+D:\Ejercicios_FA\Ejercicio01_FA\bin\Debug\Ejercicio01_FA.pdb
+D:\Ejercicios_FA\Ejercicio01_FA\obj\Debug\Ejercicio01_FA.csproj.AssemblyReference.cache
+D:\Ejercicios_FA\Ejercicio01_FA\obj\Debug\Ejercicio01_FA.csproj.CoreCompileInputs.cache
+D:\Ejercicios_FA\Ejercicio01_FA\obj\Debug\Ejercicio01_FA.exe
+D:\Ejercicios_FA\Ejercicio01_FA\obj\Debug\Ejercicio01_FA.pdb
